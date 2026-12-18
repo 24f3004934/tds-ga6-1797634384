@@ -1,1 +1,3 @@
-# tds-ga6-1797634384
+# TDS 2026 Sep GA6 - The chart without a CSV
+
+Automated agent report generator for Question 2.
