@@ -1,0 +1,2 @@
+import requests, json
+# Instructions and python script used to fetch the chart data and submit report.json
